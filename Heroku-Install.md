@@ -1,1 +1,0 @@
-This page will be used to provide a step by step guide to install Papr Boi on a Heroku instance.
