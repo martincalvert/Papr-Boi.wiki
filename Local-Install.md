@@ -1,0 +1,1 @@
+This page will be used to have a step by step by guide for running paper Boi locally.  
